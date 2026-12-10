@@ -1,10 +1,14 @@
-/*Personal Information Program
+/*
+Personal Information Program
 Write a C program that stores and prints the following information:
 1. Your name
 2. Your age
 3. Your height (in feet or metres)
 4. Your favourite letter
-5. Your favourite number*/
+5. Your favourite number 
+*/
+
+// this is my first code in c
 
 #include <stdio.h>
 int main(){
