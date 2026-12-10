@@ -1,4 +1,4 @@
-#C Programming Practice
+# C Programming Practice
 
 Welcome to my C programming practice repository!
 
