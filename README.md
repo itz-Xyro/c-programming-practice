@@ -1,4 +1,4 @@
-# 💻 C Programming Practice
+#C Programming Practice
 
 Welcome to my C programming practice repository!
 
@@ -6,7 +6,7 @@ I'm a beginner learning **C programming from scratch**, following the [Bro Code 
 
 This repository documents my learning journey, the concepts I explore, the mistakes I fix, and the programs I build along the way.
 
-## 📚 Concepts I've Learned
+## Concepts I've Learned
 
 ### Fundamentals
 - Variables and Data Types
@@ -29,7 +29,7 @@ This repository documents my learning journey, the concepts I explore, the mista
 - Handling Invalid Input
 - Division-by-Zero Checks
 
-## 🗂️ Repository Contents
+## Repository Contents
 
 Here are some of the programs currently included:
 
@@ -44,14 +44,14 @@ Here are some of the programs currently included:
 
 More programs and exercises will be added as I progress.
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 - **Language:** C
 - **Compiler:** GCC
 - **Editor:** Visual Studio Code
 - **Version Control:** Git & GitHub
 
-## ▶️ How to Run the Programs
+## How to Run the Programs
 
 1. Clone this repository:
 
