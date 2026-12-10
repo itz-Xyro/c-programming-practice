@@ -93,7 +93,7 @@ More programs and exercises will be added as I progress.
 
 ## Learning in Progress
 
-This repository is a work in progress. I'm learning one concept at a time, practising regularly, and updating my code as my understanding improves.
+This repository is a work in progress. I'm learning one concept at a time, practicing regularly, and updating my code as my understanding improves.
 
 **The goal isn't just to write code that works — it's to understand why it works.**
 
