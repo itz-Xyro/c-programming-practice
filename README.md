@@ -2,7 +2,7 @@
 
 Welcome to my C programming practice repository!
 
-I'm a beginner learning **C programming from scratch**, following the [Bro Code C Programming Full Course](https://www.youtube.com/) and practising through small assignments and projects.
+I'm a beginner learning **C programming from scratch**, following C Programming YouTube Course and practicing through small assignments and projects.
 
 This repository documents my learning journey, the concepts I explore, the mistakes I fix, and the programs I build along the way.
 
@@ -83,7 +83,7 @@ More programs and exercises will be added as I progress.
    .\calculator.exe
    ```
 
-## 🎯 My Goals
+## My Goals
 
 - Build a strong foundation in C programming.
 - Improve logical thinking and problem-solving skills.
@@ -91,7 +91,7 @@ More programs and exercises will be added as I progress.
 - Learn new concepts through hands-on exercises.
 - Gradually work towards more complex programs and projects.
 
-## 📈 Learning in Progress
+## Learning in Progress
 
 This repository is a work in progress. I'm learning one concept at a time, practising regularly, and updating my code as my understanding improves.
 
