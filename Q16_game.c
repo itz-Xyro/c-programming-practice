@@ -31,7 +31,7 @@ int main(){
     printf("what is your favourite colour (sky lover)?\n");
     fgets(colour, sizeof(colour), stdin);
     colour[strlen(colour) -1] = '\0';
-
+    
     printf("what is your favourite animal?\n");
     fgets(animal, sizeof(animal), stdin);
     animal[strlen(animal) -1] =  '\0';
