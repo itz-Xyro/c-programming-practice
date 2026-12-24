@@ -54,6 +54,27 @@ This repository documents my learning journey, the concepts I explore, the mista
 | `hello.c` | First C program |
 | `Q1_warump.c` | Warmup exercise |
 | `Q2_Basic_Calculator.c` | Basic arithmetic calculator |
+| `Q3_Rectangle_Calculator.c` | Rectangle area and perimeter |
+| `Q4_Temperature_Converter.c` | Temperature converter |
+| `Q5_Shopping_Bill.c` | Shopping bill calculator |
+| `Q5_Shopping_Bill_Bonus.c` | Bonus shopping bill exercise |
+| `Q6_Age.c` | Manual age input |
+| `Q7_Add_two_numbers.c` | Addition of two numbers |
+| `Q8_user_calcy.c` | User-input calculator |
+| `Q9_user_temp_con.c` | User-input temperature converter |
+| `Q10_user_bill_calcy.c` | Bill calculator |
+| `Q11_Number_analyzer.c` | Odd/even number analyzer |
+| `Q12_identify_integer.c` | Positive, negative, or zero checker |
+| `Q13_Grade_calcy.c` | Grade calculator |
+| `Q14_calcy.c` | Simple calculator |
+| `Q15_Number_comparison.c` | Number comparison |
+| `Q16_game.c` | Mini Mad Libs |
+| `Q17_shopping_cart.c` | Shopping cart |
+| `Q18_bill_split.c` | Restaurant bill split |
+| `Q19_Scholarship.c` | Scholarship calculator |
+| `Q20_course_reg.c` | Basic course registration |
+| `Q21_practice.c` | Loop practice |
+| `Q22_pracrice2.c` | Function prototype practice |
 | `Q23_Number_Analysis.c` | Number analysis practice |
 | `Q24_number_analysis.c` | Menu-driven number analysis program |
 
