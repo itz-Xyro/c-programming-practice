@@ -2,7 +2,7 @@
 
 Welcome to my C programming practice repository!
 
-I'm a beginner learning **C programming from scratch**, following C Programming YouTube Course and practicing through small assignments and projects.
+I'm a beginner learning **C programming from scratch**, following a C Programming YouTube course and practicing through small assignments and projects.
 
 This repository documents my learning journey, the concepts I explore, the mistakes I fix, and the programs I build along the way.
 
@@ -20,6 +20,7 @@ This repository documents my learning journey, the concepts I explore, the mista
 - `scanf()`
 - Reading integers, floats, and characters
 - Using the address operator (`&`)
+- Reading strings using `fgets()`
 
 ### Decision Making
 - `if`, `else if`, and `else`
@@ -29,18 +30,32 @@ This repository documents my learning journey, the concepts I explore, the mista
 - Handling Invalid Input
 - Division-by-Zero Checks
 
-## Repository Contents
+### Functions
+- Function Declaration and Definition
+- Function Prototypes
+- Function Parameters and Arguments
+- Return Values
+- Calling Functions
 
-Here are some of the programs currently included:
+### Loops
+- `while` Loops
+- `for` Loops
+- Nested Loops
+- `break` and `continue`
+- Loop Counters
+- Running Totals and Accumulators
+- Repeated User Input
+- Menu-Driven Programs
+
+## Repository Contents
 
 | File | Description |
 |---|---|
-| `Q1_warump.c` | First C programming exercise |
+| `hello.c` | First C program |
+| `Q1_warump.c` | Warmup exercise |
 | `Q2_Basic_Calculator.c` | Basic arithmetic calculator |
-| `Q3_Rectangle_Calculator.c` | Rectangle area and perimeter |
-| `Q4_Temperature_Converter.c` | Celsius to Fahrenheit conversion |
-| `Q5_Shopping_Bill.c` | Shopping bill and discount calculator |
-| `Q5_Shopping_Bill_Bonus/` | Bonus shopping bill exercise |
+| `Q23_Number_Analysis.c` | Number analysis practice |
+| `Q24_number_analysis.c` | Menu-driven number analysis program |
 
 More programs and exercises will be added as I progress.
 
